@@ -1,0 +1,82 @@
+.child3{
+    border: 1px;
+    border-radius: 12px;
+    width: 830px;
+    height: 50px;
+    background-color: #e2e4e8;
+    color: #fafaf9;
+    padding: 5px;
+    text-align: center;
+    margin-top: 100px;
+    margin-left: 300px;
+}
+.button3{
+    width: 165px;
+    height: 40px;
+    border-radius: 8px;
+    padding: 8px 16px 8px 16px;
+    gap: 8px;
+    margin-top: 3px;
+}
+.button3:hover{
+    background-color: #0f1a2a;
+    color: #ffffff;
+}
+.a{
+    text-decoration: none;
+    margin-left: 30px;
+}
+.button{
+    width: 179px;
+    height: 42px;
+    border-radius: 99px;
+    background-color: #0f1a2a;
+    color: #ffffff;
+    margin-top: 20px;
+}
+.p{
+    margin-top: 10px;
+}
+.child{
+    margin-top: 100px;
+    margin-left: 40px;
+}
+.img{
+    width: 586.62px;
+    height: 331.61px;
+}
+.group{
+    width: 40px;
+    height: 40px;
+}
+.child1{
+    display: flex;
+}
+.desk{
+    background-color: #EFF6FF;
+    width: 844px;
+    height: 432px;
+    display: flex;
+    margin-top: 50px;
+    margin-left: 50px;
+}
+.logo2{
+    width: 115.74px;
+    height: 23.15px;
+}
+.p1{
+    font-size: 15.32px;
+    font-weight: 400;
+}
+.logo{
+    width: 81.24px;
+    height: 30px;
+    color: #0f1a2a;
+}
+.desk1{
+    margin-top: 150px;
+    margin-left: 20px;
+}
+.img{
+    margin-top: 60px;
+}
